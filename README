@@ -1,0 +1,104 @@
+👋 Hi, I'm Reid VanTrieste
+
+Computer Science Student | Cybersecurity | Machine Learning | Full-Stack Developer
+
+I'm a CS student with hands-on experience in machine learning for Water Distribution Networks, cybersecurity operations, and full-stack development with Spring Boot + React.
+I enjoy building real systems, analyzing complex datasets, and solving problems that mix engineering, security, and data science.
+
+🚀 Projects I'm Working On
+🔹 Water Distribution Network Leak Detection (ML + Time Series)
+
+Using XGBoost, RF, LSTM, GNN, and RNN for anomaly detection
+
+Building PR-AUC optimized models to catch leaks early
+
+LeakDB + Kaggle water network datasets
+
+GPU-accelerated notebooks (Colab) + parquet optimizations
+
+Clear visualizations and metrics for model evaluation
+
+🔹 Book & Movie Library (Spring Boot + React)
+
+Java Spring Boot REST API (H2 + JPA)
+
+React front end with Material UI
+
+CRUD operations, searching, data persistence
+
+Tested via Postman and connected through Vite
+
+🔹 LectureLink (React App)
+
+Live anonymous Q&A tool for classrooms
+
+Simple, fast, context-based state management
+
+🔹 BashBook (Linux Social Network)
+
+Unix-based mini social network
+
+Pipes, client/server message passing
+
+User authentication + posting
+
+🔹 Cybersecurity Research & SOC Work
+
+BloodHound CE (SharpHound + AzureHound)
+
+Identity attack path mapping
+
+Splunk dashboards for OS monitoring
+
+ZAP/Burp penetration testing labs
+
+AD/Okta threat modeling & identity hardening
+
+🛠 Tech Stack
+Languages
+
+Python • Java • JavaScript • TypeScript • C • SQL • Bash • (Learning Rust)
+
+Frameworks & Tools
+
+Spring Boot • React • Vite • Docker
+XGBoost • Scikit-Learn • PyTorch
+Splunk • BloodHound • SharpHound • AzureHound
+Postman • Git • Jupyter • VMware • WSL
+
+📚 What You’ll Find in My Repos
+
+Machine learning notebooks (XGBoost → LSTM pipelines)
+
+MVC-style full-stack applications
+
+Cybersecurity write-ups + AD analysis projects
+
+Data engineering + parquet optimizations
+
+Algorithms, OS, and systems programming assignments
+
+Research notes & visualizations for anomaly detection
+
+📫 Connect
+
+LinkedIn: add your link here
+Email: optional to include
+
+⚡ Fun Fact
+
+I’m currently training for a marathon and building an app to create AI-powered personalized running plans using Strava data.
+<!--
+**ReidVanTrieste/ReidVanTrieste** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
