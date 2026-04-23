@@ -1,104 +1,85 @@
 👋 Hi, I'm Reid VanTrieste
 
-Computer Science Student | Cybersecurity | Machine Learning | Full-Stack Developer
+ML Engineer · SOC Technician · CS @ Fairfield '26 · M.S. AI @ Penn '28
 
-I'm a CS student with hands-on experience in machine learning for Water Distribution Networks, cybersecurity operations, and full-stack development with Spring Boot + React.
-I enjoy building real systems, analyzing complex datasets, and solving problems that mix engineering, security, and data science.
+Available May 2026 · Philadelphia, PA
 
-🚀 Projects I'm Working On
-🔹 Water Distribution Network Leak Detection (ML + Time Series)
+---
 
-Using XGBoost, RF, LSTM, GNN, and RNN for anomaly detection
+CS senior graduating May 2026, heading to Penn for an M.S. in AI. I have hands-on experience building production ML models — LSTM + GNN leak detection, XGBoost anomaly detection, NLP pipelines — and working inside a live Security Operations Center. I target roles at the intersection of AI and security.
 
-Building PR-AUC optimized models to catch leaks early
+---
 
-LeakDB + Kaggle water network datasets
+🚀 What I'm Working On
 
-GPU-accelerated notebooks (Colab) + parquet optimizations
+🔹 Water Distribution Network Leak Detection (ML Research)
 
-Clear visualizations and metrics for model evaluation
+Joint LSTM + GINEConv (GNN) model: F1=0.93, ROC-AUC=0.981 on 109K+ held-out windows across 4 pipe topologies
+Scaled training from 50 → 2,000+ scenarios (1.46M graph windows) with parallelized CSV-to-Parquet preprocessing
+Production-hardened pipeline: crash-safe checkpoints, SIGTERM handling, per-epoch heartbeat monitoring
+XGBoost classifier on live sensor data: 96.9% Precision, 99.7% Recall
 
-🔹 Book & Movie Library (Spring Boot + React)
+🔹 Emotion & Trust Classifier (NLP Research)
 
-Java Spring Boot REST API (H2 + JPA)
+Multi-task NLP pipeline: 27 emotional states, sentiment, and trust levels
+210,000+ human-annotated text segments
+TF-IDF + One-vs-Rest Logistic Regression with SHAP/LIME explainability
+62.7% trust detection accuracy, 61.2% sentiment accuracy
 
-React front end with Material UI
+🔹 SOC & Security Engineering
 
-CRUD operations, searching, data persistence
+Splunk + Python detection scans and dashboards for blocked traffic and risk trends
+Audited 45,000+ Microsoft Active Directory accounts; disabled inactive users
+IsolationForest anomaly detection on 20,000+ network logs across 30-day spans
+BloodHound enumeration for AD privilege escalation mapping
+ML research on Splunk AI capabilities; presenting findings to CISO
 
-Tested via Postman and connected through Vite
+---
 
-🔹 LectureLink (React App)
+🛠 Skills & Tools
 
-Live anonymous Q&A tool for classrooms
+Languages:     Python · Java · JavaScript · TypeScript · Bash · C · C++ · HTML
+ML & AI:       TensorFlow · PyTorch Geometric · Scikit-learn · XGBoost · Pandas · NumPy · Keras
+Security:      Splunk · BloodHound · Active Directory · Kali Linux · SPL · IsolationForest
+Techniques:    NLP · Anomaly Detection · LSTMs · GNNs · GINEConv · DDP · XAI (SHAP/LIME) · Time-Series
+Platforms:     Jupyter · Microsoft Active Directory · Kali Linux · Windows · Unix/Linux
 
-Simple, fast, context-based state management
+---
 
-🔹 BashBook (Linux Social Network)
+🎓 Education
 
-Unix-based mini social network
+University of Pennsylvania — M.S. Engineering: Artificial Intelligence (Expected May 2028)
+Focus: Ethically-based AI/ML Engineering in cybersecurity and real-world infrastructure
 
-Pipes, client/server message passing
+Fairfield University — B.S. Computer Science, Minor: Mathematics (May 2026) · GPA: 3.4
+Coursework: Cybersecurity · Deep Learning · Machine Learning · Data Science · Ethical Hacking · Computer Networks · Database Systems · Software Engineering · Operating Systems · Theory of Computation
 
-User authentication + posting
+---
 
-🔹 Cybersecurity Research & SOC Work
+💼 Experience
 
-BloodHound CE (SharpHound + AzureHound)
+Machine Learning Engineer — School of Engineering & Computing, Fairfield (Sept 2025–Present)
+Sponsored by Recursive AI · Fairfield, CT
 
-Identity attack path mapping
+SOC Technician — Fairfield University Security Operations Center (Sept 2025–Present)
+Fairfield, CT
 
-Splunk dashboards for OS monitoring
+Assistant Land Director — YMCA Camp Tockwogh (May 2025–Sept 2025)
+Managed 50+ staff and 400+ campers; applied data-driven scheduling approaches
 
-ZAP/Burp penetration testing labs
+---
 
-AD/Okta threat modeling & identity hardening
+🏅 Activities
 
-🛠 Tech Stack
-Languages
+Co-founder · Fairfield Kickboxing Club (2024–2026)
+Member · Fairfield AI Club (2023–2026)
 
-Python • Java • JavaScript • TypeScript • C • SQL • Bash • (Learning Rust)
-
-Frameworks & Tools
-
-Spring Boot • React • Vite • Docker
-XGBoost • Scikit-Learn • PyTorch
-Splunk • BloodHound • SharpHound • AzureHound
-Postman • Git • Jupyter • VMware • WSL
-
-📚 What You’ll Find in My Repos
-
-Machine learning notebooks (XGBoost → LSTM pipelines)
-
-MVC-style full-stack applications
-
-Cybersecurity write-ups + AD analysis projects
-
-Data engineering + parquet optimizations
-
-Algorithms, OS, and systems programming assignments
-
-Research notes & visualizations for anomaly detection
+---
 
 📫 Connect
 
-LinkedIn: add your link here
-Email: optional to include
+LinkedIn: linkedin.com/in/reidvantrieste
+Email: Reidvantrieste@gmail.com
+Location: Philadelphia, PA area
 
-⚡ Fun Fact
-
-I’m currently training for a marathon and building an app to create AI-powered personalized running plans using Strava data.
-<!--
-**ReidVanTrieste/ReidVanTrieste** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to full-time roles starting May 2026 — ML Engineering, SOC/Security, and hybrid AI-Security positions.
