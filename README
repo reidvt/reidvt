@@ -1,85 +1,85 @@
-👋 Hi, I'm Reid VanTrieste
+# Hi, I'm Reid VanTrieste 👋
 
-ML Engineer · SOC Technician · CS @ Fairfield '26 · M.S. AI @ Penn '28
+**M.S. AI @ Penn Engineering · ML Engineer · SOC Technician**
 
-Available May 2026 · Philadelphia, PA
-
----
-
-CS senior graduating May 2026, heading to Penn for an M.S. in AI. I have hands-on experience building production ML models — LSTM + GNN leak detection, XGBoost anomaly detection, NLP pipelines — and working inside a live Security Operations Center. I target roles at the intersection of AI and security.
-
----
-
-🚀 What I'm Working On
-
-🔹 Water Distribution Network Leak Detection (ML Research)
-
-Joint LSTM + GINEConv (GNN) model: F1=0.93, ROC-AUC=0.981 on 109K+ held-out windows across 4 pipe topologies
-Scaled training from 50 → 2,000+ scenarios (1.46M graph windows) with parallelized CSV-to-Parquet preprocessing
-Production-hardened pipeline: crash-safe checkpoints, SIGTERM handling, per-epoch heartbeat monitoring
-XGBoost classifier on live sensor data: 96.9% Precision, 99.7% Recall
-
-🔹 Emotion & Trust Classifier (NLP Research)
-
-Multi-task NLP pipeline: 27 emotional states, sentiment, and trust levels
-210,000+ human-annotated text segments
-TF-IDF + One-vs-Rest Logistic Regression with SHAP/LIME explainability
-62.7% trust detection accuracy, 61.2% sentiment accuracy
-
-🔹 SOC & Security Engineering
-
-Splunk + Python detection scans and dashboards for blocked traffic and risk trends
-Audited 45,000+ Microsoft Active Directory accounts; disabled inactive users
-IsolationForest anomaly detection on 20,000+ network logs across 30-day spans
-BloodHound enumeration for AD privilege escalation mapping
-ML research on Splunk AI capabilities; presenting findings to CISO
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-reidvantrieste-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/reidvantrieste)
+[![Email](https://img.shields.io/badge/Email-Reidvantrieste@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Reidvantrieste@gmail.com)
+![Location](https://img.shields.io/badge/📍_Philadelphia,_PA-grey?style=flat)
+![Status](https://img.shields.io/badge/🟢_Open_to_Work-ML_·_Security_·_AI--Security-brightgreen?style=flat)
 
 ---
 
-🛠 Skills & Tools
+## About
 
-Languages:     Python · Java · JavaScript · TypeScript · Bash · C · C++ · HTML
-ML & AI:       TensorFlow · PyTorch Geometric · Scikit-learn · XGBoost · Pandas · NumPy · Keras
-Security:      Splunk · BloodHound · Active Directory · Kali Linux · SPL · IsolationForest
-Techniques:    NLP · Anomaly Detection · LSTMs · GNNs · GINEConv · DDP · XAI (SHAP/LIME) · Time-Series
-Platforms:     Jupyter · Microsoft Active Directory · Kali Linux · Windows · Unix/Linux
+ML engineer and security practitioner building production-grade AI systems. I specialize in time-series and graph neural networks for infrastructure monitoring, and I work inside a live SOC applying ML to real-world threat detection. Currently pursuing an M.S. in AI at Penn Engineering while open to full-time roles in ML Engineering, Security Engineering, or hybrid AI-Security.
 
 ---
 
-🎓 Education
+## Featured Projects
 
-University of Pennsylvania — M.S. Engineering: Artificial Intelligence (Expected May 2028)
-Focus: Ethically-based AI/ML Engineering in cybersecurity and real-world infrastructure
+### 🔷 Water Network Leak Detection — LSTM + GNN
+> Joint LSTM + GINEConv model trained on 1.46M graph windows across 2,000+ pipe scenarios
 
-Fairfield University — B.S. Computer Science, Minor: Mathematics (May 2026) · GPA: 3.4
-Coursework: Cybersecurity · Deep Learning · Machine Learning · Data Science · Ethical Hacking · Computer Networks · Database Systems · Software Engineering · Operating Systems · Theory of Computation
+- **F1 = 0.93 · ROC-AUC = 0.981** on 109K+ held-out windows across 4 topologies
+- XGBoost classifier on live sensor data: **96.9% Precision · 99.7% Recall**
+- Production pipeline: crash-safe checkpoints, SIGTERM handling, per-epoch heartbeat monitoring
+- Parallelized CSV-to-Parquet preprocessing; scaled from 50 → 2,000+ scenarios
 
----
+### 🔷 Emotion & Trust Classifier — NLP
+> Multi-task pipeline over 210K+ human-annotated text segments
 
-💼 Experience
+- 27 emotional states · sentiment · trust levels
+- TF-IDF + One-vs-Rest Logistic Regression with SHAP/LIME explainability
+- 62.7% trust detection accuracy · 61.2% sentiment accuracy
 
-Machine Learning Engineer — School of Engineering & Computing, Fairfield (Sept 2025–Present)
-Sponsored by Recursive AI · Fairfield, CT
+### 🔷 SOC Detection Engineering
+> Live security operations work at Fairfield University SOC
 
-SOC Technician — Fairfield University Security Operations Center (Sept 2025–Present)
-Fairfield, CT
-
-Assistant Land Director — YMCA Camp Tockwogh (May 2025–Sept 2025)
-Managed 50+ staff and 400+ campers; applied data-driven scheduling approaches
-
----
-
-🏅 Activities
-
-Co-founder · Fairfield Kickboxing Club (2024–2026)
-Member · Fairfield AI Club (2023–2026)
+- Splunk + Python detection scans for blocked traffic and risk trends
+- Audited 45,000+ Active Directory accounts; disabled inactive users
+- IsolationForest anomaly detection on 20,000+ network logs (30-day spans)
+- BloodHound AD privilege escalation mapping; ML research presented to CISO
 
 ---
 
-📫 Connect
+## Tech Stack
 
-LinkedIn: linkedin.com/in/reidvantrieste
-Email: Reidvantrieste@gmail.com
-Location: Philadelphia, PA area
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnu-bash&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 
-Open to full-time roles starting May 2026 — ML Engineering, SOC/Security, and hybrid AI-Security positions.
+**ML & AI**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**Security**
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=microsoft&logoColor=white)
+
+**Techniques:** LSTMs · GNNs (GINEConv) · NLP · Anomaly Detection · XAI (SHAP/LIME) · DDP · Time-Series
+
+---
+
+## Experience
+
+**Machine Learning Engineer** · School of Engineering & Computing, Fairfield University *(Sept 2025 – May 2026)*
+Sponsored by Recursive AI
+
+**SOC Technician** · Fairfield University Security Operations Center *(Sept 2025 – May 2026)*
+
+---
+
+## Education
+
+🎓 **University of Pennsylvania** — M.S. Engineering: Artificial Intelligence *(Expected May 2028)*
+
+🎓 **Fairfield University** — B.S. Computer Science, Minor: Mathematics · GPA 3.4 *(May 2026)*
