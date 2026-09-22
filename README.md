@@ -1,17 +1,18 @@
 # Hi, I'm Reid VanTrieste 👋
 
-**M.S. AI @ Penn Engineering · ML Engineer · SOC Technician**
+**ML Engineer · SOC Technician · M.S. AI @ Penn Engineering**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-reidvantrieste-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/reidvantrieste)
-[![Email](https://img.shields.io/badge/Email-Reidvantrieste@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Reidvantrieste@gmail.com)
-![Location](https://img.shields.io/badge/📍_Philadelphia,_PA-grey?style=flat)
-![Status](https://img.shields.io/badge/🟢_Open_to_Work-ML_·_Security_·_AI--Security-brightgreen?style=flat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-reidvantrieste-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/reidvantrieste)
+[![Email](https://img.shields.io/badge/Email-Reidvantrieste%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Reidvantrieste@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-reidvantrieste.dev-2ec87a?style=flat&logo=vercel&logoColor=white)](https://reidvantrieste.dev)
+![Location](https://img.shields.io/badge/📍_Philadelphia,_PA-555?style=flat)
+![Status](https://img.shields.io/badge/🟢_Open_to_Work-ML_·_Security_·_AI--Security-2ec87a?style=flat)
 
 ---
 
 ## About
 
-ML engineer and security practitioner building production-grade AI systems. I specialize in time-series and graph neural networks for infrastructure monitoring, and I work inside a live SOC applying ML to real-world threat detection. Currently pursuing an M.S. in AI at Penn Engineering while open to full-time roles in ML Engineering, Security Engineering, or hybrid AI-Security.
+ML engineer and security practitioner building production-grade AI systems. I specialize in time-series and graph neural networks for infrastructure monitoring, and work inside a live SOC applying ML to real-world threat detection. Currently pursuing an M.S. in AI at Penn Engineering — open to full-time roles in ML Engineering, Security Engineering, or hybrid AI-Security.
 
 ---
 
@@ -65,7 +66,16 @@ ML engineer and security practitioner building production-grade AI systems. I sp
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=microsoft&logoColor=white)
 
-**Techniques:** LSTMs · GNNs (GINEConv) · NLP · Anomaly Detection · XAI (SHAP/LIME) · DDP · Time-Series
+**Techniques:** LSTMs · GNNs (GINEConv) · NLP · Anomaly Detection · XAI (SHAP/LIME) · Time-Series
+
+---
+
+## GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=reidvt&show_icons=true&theme=dark&hide_border=true&bg_color=0a0d0f&title_color=2ec87a&icon_color=5ab4d6&text_color=d0e8f0" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reidvt&layout=compact&theme=dark&hide_border=true&bg_color=0a0d0f&title_color=2ec87a&text_color=d0e8f0" height="150" alt="Top Languages" />
+</p>
 
 ---
 
